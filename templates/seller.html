@@ -1,0 +1,11 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>Seller Dashboard</h3>
+<form action="/add_product" method="POST" class="mb-3">
+    <input name="name" placeholder="Name"> <input name="price" placeholder="Price"> <button class="btn btn-success">Add</button>
+</form>
+<table class="table bg-white">
+    <thead><tr><th>Name</th><th>Price</th></tr></thead>
+    <tbody>{% for p in prods %}<tr><td>{{p.name}}</td><td>${{p.price}}</td></tr>{% endfor %}</tbody>
+</table>
+{% endblock %}

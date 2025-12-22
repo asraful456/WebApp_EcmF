@@ -1,0 +1,5 @@
+{% extends "base.html" %}
+{% block content %}
+<h3>My Cart</h3>
+<ul class="list-group">{% for item in items %}<li class="list-group-item">{{item.name}} - ${{item.price}}</li>{% endfor %}</ul>
+{% endblock %}

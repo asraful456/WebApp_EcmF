@@ -1,0 +1,19 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": ["Hi", "Hello"],
+      "responses": ["Hi! Welcome to our store."]
+    },
+    {
+      "tag": "shipping",
+      "patterns": ["shipping", "delivery"],
+      "responses": ["Delivery takes 3-5 days."]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": ["Bye", "See you"],
+      "responses": ["Goodbye!"]
+    }
+  ]
+}
